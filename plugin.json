@@ -1,0 +1,11 @@
+{
+  "name": "requirements-to-prototype",
+  "displayName": "Requirements to Prototype",
+  "version": "0.1.0",
+  "description": "从原始业务需求逐步演进到结构化需求规格、低保真线框图及高保真可交互原型的完整工作流。",
+  "suggestedPrompts": [
+    "帮我把这段模糊的业务想法整理成结构化需求规格说明书",
+    "根据这份结构化 PRD 生成对应的低保真线框图布局",
+    "把这组低保真线框图转化为高保真可交互原型页面"
+  ]
+}

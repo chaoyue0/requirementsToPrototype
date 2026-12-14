@@ -1,0 +1,9 @@
+{
+  "id": "low-fidelity-wireframe",
+  "name": "低保真线框图助手",
+  "version": "0.1.0",
+  "description": "负责将结构化需求转换为低保真线框图与页面布局草图。",
+  "type": "prompt",
+  "triggers": ["低保真线框图", "线框图", "页面草图", "信息架构"],
+  "tags": ["产品设计", "线框图", "原型设计"]
+}

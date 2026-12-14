@@ -1,0 +1,9 @@
+{
+  "id": "high-fidelity-prototype",
+  "name": "高保真原型图助手",
+  "version": "0.1.0",
+  "description": "负责将低保真线框图转为高保真原型图与可交互界面设计。",
+  "type": "prompt",
+  "triggers": ["高保真原型", "可交互原型", "界面原型", "UI原型"],
+  "tags": ["产品设计", "高保真原型", "UI设计"]
+}

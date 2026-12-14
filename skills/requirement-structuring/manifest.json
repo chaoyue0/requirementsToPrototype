@@ -1,0 +1,9 @@
+{
+  "id": "requirement-structuring",
+  "name": "需求结构化助手",
+  "version": "0.1.0",
+  "description": "负责将模糊、歧义或“糟糕”的需求转化为精确、可测试的需求规格说明书。当输入已经是清晰的需求工单时不要使用，应直接使用 low-fidelity-wireframe。",
+  "type": "prompt",
+  "triggers": ["需求结构化", "需求拆解", "写PRD", "需求规格说明书"],
+  "tags": ["产品设计", "需求分析", "PRD"]
+}
